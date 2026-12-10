@@ -1,0 +1,6 @@
+segment,customers,avg_sales,avg_profit,avg_discount,avg_recency,total_profit,customer_share_%,profit_share_%
+VIP,111,23815.37,4195.37,0.11,16.35,465686.59,14.0,31.8
+Profitable Lapsing,223,13310.47,1982.57,0.11,37.88,442114.1,28.1,30.2
+Big Buyers (High Discount),179,18326.06,1666.75,0.16,24.22,298348.63,22.5,20.4
+Active Now,147,14475.37,1516.64,0.14,4.05,222945.56,18.5,15.2
+Discount Seekers,135,11741.33,267.28,0.2,30.95,36082.8,17.0,2.5

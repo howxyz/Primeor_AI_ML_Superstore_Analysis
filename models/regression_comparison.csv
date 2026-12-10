@@ -1,0 +1,11 @@
+,MAE,RMSE,R2
+Extra Trees (tuned),34.317,91.962,0.72
+Extra Trees,34.356,92.319,0.718
+Random Forest (tuned),34.497,94.182,0.707
+Random Forest,34.572,94.141,0.707
+Gradient Boosting (tuned),35.799,103.835,0.646
+Gradient Boosting,35.892,104.209,0.644
+Decision Tree,45.576,129.842,0.441
+Linear Regression,58.822,144.451,0.314
+Ridge,58.821,144.45,0.314
+KNN,51.145,145.136,0.304
